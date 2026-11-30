@@ -1,0 +1,6 @@
+{
+  "name": "Vitali",
+  "description": "Personal wellness, biometric telemetry, nutrition journal, and movement tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
